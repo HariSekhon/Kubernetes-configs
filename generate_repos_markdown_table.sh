@@ -4,7 +4,7 @@
 #  Author: Hari Sekhon
 #  Date: 2024-07-11 17:02:15 +0200 (Thu, 11 Jul 2024)
 #
-#  https///github.com/HariSekhon/Kubernetes-configs
+#  https://github.com/HariSekhon/Kubernetes-configs
 #
 #  License: see accompanying Hari Sekhon LICENSE file
 #
@@ -13,7 +13,7 @@
 #  https://www.linkedin.com/in/HariSekhon
 #
 
-# Generates the GitHub Markdown table of repos in the README.md and Helm reading in https///github.com/HariSekhon/Knowledge-Base
+# Generates the GitHub Markdown table of repos in the README.md and Helm reading in https://github.com/HariSekhon/Knowledge-Base
 
 set -euo pipefail
 [ -n "${DEBUG:-}" ] && set -x

@@ -4,7 +4,7 @@
 #  Author: Hari Sekhon
 #  Date: 2024-07-11 16:45:32 +0200 (Thu, 11 Jul 2024)
 #
-#  https///github.com/HariSekhon/Kubernetes-configs
+#  https://github.com/HariSekhon/Kubernetes-configs
 #
 #  License: see accompanying Hari Sekhon LICENSE file
 #
